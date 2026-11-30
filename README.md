@@ -1,6 +1,5 @@
 ### Hi, I'm ZongYangBigPolo 👋
 
-- 🛠️ [**it-supervision-skills**](https://github.com/zongyangbigpolo/it-supervision-skills) — 信息技术服务监理（GB/T 19668）AI Agent Skills：监理规划、日志、通知单、阶段验收、等保检查、到货验收、现场照片自动配图
 - 📫 zongyangpolo@gmail.com
 
 <picture>
